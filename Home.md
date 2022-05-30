@@ -1,0 +1,1 @@
+Frigostock wiki
